@@ -5,3 +5,5 @@ Security Vulnerability Public Notice
 There is a security vulnerability in one or more of rails dependencies.
 
 1. Gemfile.lock in 2.0.1. Learn more, https://nvd.nist.gov/vuln/detail/CVE-2018-11627[CVE-2018-11627].
+
+Copyright(c) Christine Sindelar. All Rights Reserved.
